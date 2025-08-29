@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LikHaus Solutions</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-bg: #031329;
+            --accent-gold: #b78f41;
+            --text-white: #ffffff;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--primary-bg);
+            color: var(--text-white);
+        }
+        .bg-primary {
+            background-color: var(--primary-bg);
+        }
+        .text-accent-gold {
+            color: var(--accent-gold);
+        }
+        .bg-accent-gold {
+            background-color: var(--accent-gold);
+        }
+        .border-accent-gold {
+            border-color: var(--accent-gold);
+        }
+        /* Custom scrollbar for webkit browsers */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #111;
+        }
+        ::-webkit-scrollbar-thumb {
+            background-color: var(--accent-gold);
+            border-radius: 4px;
+        }
+        #hero {
+            background-image: linear-gradient(rgba(3, 19, 41, 0.7), rgba(3, 19, 41, 0.7)), url('https://cdn.wallpapersafari.com/96/39/RATYa9.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+        #how-it-works {
+            background-image: linear-gradient(rgba(3, 19, 41, 0.7), rgba(3, 19, 41, 0.7)), url('https://media.istockphoto.com/id/937641228/photo/london-architecture-at-night.jpg?s=612x612&w=0&k=20&c=JOjJpz6m2N5Zx_wTqqoByjYygq95Qnbidw2OBN8lgds=');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-primary text-text-white">
+
+    <!-- Navbar -->
+    <nav class="sticky top-0 z-50 p-4 shadow-lg bg-primary/90 backdrop-blur-sm">
+        <div class="container mx-auto flex justify-between items-center">
+            <a href="#" class="text-xl font-bold text-accent-gold">
+                <span>LikHaus Solutions</span>
+            </a>
+            <div class="md:flex space-x-6 hidden">
+                <a href="#about" class="hover:text-accent-gold transition-colors duration-300">About Us</a>
+                <a href="#services" class="hover:text-accent-gold transition-colors duration-300">Services</a>
+                <a href="#how-it-works" class="hover:text-accent-gold transition-colors duration-300">How It Works</a>
+                <a href="#contact" class="hover:text-accent-gold transition-colors duration-300">Contact</a>
+            </div>
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden focus:outline-none">
+                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-4 6h4"></path>
+                </svg>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden mt-2 space-y-2 text-center">
+            <a href="#about" class="block py-2 hover:text-accent-gold transition-colors duration-300 border-b border-gray-700">About Us</a>
+            <a href="#services" class="block py-2 hover:text-accent-gold transition-colors duration-300 border-b border-gray-700">Services</a>
+            <a href="#how-it-works" class="block py-2 hover:text-accent-gold transition-colors duration-300 border-b border-gray-700">How It Works</a>
+            <a href="#contact" class="block py-2 hover:text-accent-gold transition-colors duration-300 border-b border-gray-700">Contact</a>
+        </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section id="hero" class="min-h-screen flex items-center justify-center text-center py-20">
+        <div class="max-w-5xl px-4">
+            <h1 class="text-4xl sm:text-5xl lg:text-7xl font-bold text-accent-gold mb-6 leading-tight">Your DFY Growth System for AEC Firms.</h1>
+            <p class="text-lg sm:text-xl md:text-2xl text-white leading-relaxed max-w-3xl mx-auto">
+                LikHaus Solutions helps architecture, engineering, and construction firms generate high-quality leads, manage client intake, and schedule qualified project consultations—so you can focus on delivering exceptional projects.
+            </p>
+            <a href="https://calendly.com/likhaussolutions/consultation-call" class="inline-block mt-8 px-8 py-3 rounded-lg text-lg font-semibold bg-accent-gold text-white hover:opacity-90 transition-opacity duration-300">See How It Works</a>
+        </div>
+    </section>
+
+    <main class="container mx-auto p-4 sm:p-6 lg:p-12">
+        <!-- About Us Section -->
+        <section id="about" class="min-h-screen flex flex-col items-center justify-center py-20 bg-primary">
+            <div class="text-center max-w-4xl px-4">
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-accent-gold mb-6">A Creative House for Business Growth.</h1>
+                <p class="text-lg sm:text-xl leading-relaxed mb-12">
+                    LikHaus Solutions is a Done-For-You (DFY) business growth partner for AEC firms. Rooted in Filipino creativity (Likha) and inspired by precise design (Haus), we deliver high-quality leads and manage the entire intake process—from ads to landing pages to initial qualification. Our goal is to free your time, let you focus on projects, and give your firm a consistent stream of ready-to-consult clients.
+                </p>
+            </div>
+            
+            <div class="w-full max-w-4xl px-4 grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Our Mission -->
+                <div class="bg-gray-800 p-8 rounded-xl shadow-lg transform hover:scale-105 transition-transform duration-300 border-2 border-transparent hover:border-accent-gold">
+                    <p class="text-sm uppercase tracking-widest text-accent-gold mb-2 font-bold">Our Mission</p>
+                    <h2 class="text-2xl font-bold text-accent-gold mb-4">Empowering Builders to Focus on What They Do Best.</h2>
+                    <p class="text-gray-300">
+                        LikHaus Solutions exists to help architecture, engineering, and construction firms grow efficiently by providing a DFY lead generation system. We handle ads, landing pages, and lead qualification—ensuring your firm meets the right clients while you focus on design and construction excellence.
+                    </p>
+                </div>
+                
+                <!-- Our Vision -->
+                <div class="bg-gray-800 p-8 rounded-xl shadow-lg transform hover:scale-105 transition-transform duration-300 border-2 border-transparent hover:border-accent-gold">
+                    <p class="text-sm uppercase tracking-widest text-accent-gold mb-2 font-bold">Our Vision</p>
+                    <h2 class="text-2xl font-bold text-accent-gold mb-4">To Be the Go-To Growth Partner for Every AEC Firm.</h2>
+                    <p class="text-gray-300">
+                        We aim to become the most trusted DFY partner for construction and design professionals. LikHaus Solutions will be known as the creative “house” where strategy, marketing, and lead systems converge to help AEC firms scale and succeed consistently.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="min-h-screen flex items-center justify-center py-20 bg-primary">
+            <div class="text-center w-full">
+                <h3 class="text-xl sm:text-2xl font-bold text-white mb-2">SERVICES</h3>
+                <h2 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-accent-gold mb-12">Done-For-You Solutions Designed for AEC Firms</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                    <!-- Service Card 1: DFY Ads & Campaigns -->
+                    <div class="bg-gray-800 p-8 rounded-xl shadow-lg transform hover:scale-105 transition-transform duration-300 border-2 border-transparent hover:border-accent-gold">
+                        <img src="https://cdn-icons-gif.flaticon.com/17556/17556470.gif" alt="DFY Ads icon" class="h-20 w-20 mx-auto mb-4 object-contain">
+                        <h3 class="text-2xl font-semibold mb-4 text-accent-gold">DFY Ads & Campaigns</h3>
+                        <p class="text-gray-300">We design and manage paid ad campaigns that attract high-quality clients interested in your services.</p>
+                    </div>
+                    <!-- Service Card 2: Landing Page Development -->
+                    <div class="bg-gray-800 p-8 rounded-xl shadow-lg transform hover:scale-105 transition-transform duration-300 border-2 border-transparent hover:border-accent-gold">
+                        <img src="https://cdn-icons-gif.flaticon.com/8722/8722708.gif" alt="Landing Page icon" class="h-20 w-20 mx-auto mb-4 object-contain">
+                        <h3 class="text-2xl font-semibold mb-4 text-accent-gold">Landing Page Development</h3>
+                        <p class="text-gray-300">Custom landing pages built to capture client details effectively, designed to convert visitors into leads.</p>
+                    </div>
+                    <!-- Service Card 3: Lead Qualification & Scheduling -->
+                    <div class="bg-gray-800 p-8 rounded-xl shadow-lg transform hover:scale-105 transition-transform duration-300 border-2 border-transparent hover:border-accent-gold">
+                        <img src="https://cdn-icons-gif.flaticon.com/19026/19026358.gif" alt="Lead Qualification icon" class="h-20 w-20 mx-auto mb-4 object-contain">
+                        <h3 class="text-2xl font-semibold mb-4 text-accent-gold">Lead Qualification & Scheduling</h3>
+                        <p class="text-gray-300">Our team screens leads based on your criteria.</p>
+                    </div>
+                    <!-- Service Card 4: Consultation Support -->
+                    <div class="bg-gray-800 p-8 rounded-xl shadow-lg transform hover:scale-105 transition-transform duration-300 border-2 border-transparent hover:border-accent-gold">
+                        <img src="https://cdn-icons-gif.flaticon.com/10690/10690297.gif" alt="Consultation icon" class="h-20 w-20 mx-auto mb-4 object-contain">
+                        <h3 class="text-2xl font-semibold mb-4 text-accent-gold">Consultation Support</h3>
+                        <p class="text-gray-300">We prepare your qualified leads for a smooth handoff, ensuring your sales/closing process is focused on project meetings only.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us Section -->
+        <section id="why-us" class="min-h-screen flex flex-col items-center justify-center py-20 bg-primary">
+            <div class="text-center w-full max-w-4xl px-4">
+                <h3 class="text-xl sm:text-2xl font-bold text-white mb-2">WHY CHOOSE US</h3>
+                <h2 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-accent-gold mb-12">Why AEC Firms Partner with LikHaus Solutions</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-gray-800 p-8 rounded-xl shadow-lg transform hover:scale-105 transition-transform duration-300 border-2 border-transparent hover:border-accent-gold">
+                        <h3 class="text-2xl font-semibold mb-2 text-accent-gold">DFY System</h3>
+                        <p class="text-gray-300">From ads to qualified leads, we manage the process end-to-end.</p>
+                    </div>
+                    <div class="bg-gray-800 p-8 rounded-xl shadow-lg transform hover:scale-105 transition-transform duration-300 border-2 border-transparent hover:border-accent-gold">
+                        <h3 class="text-2xl font-semibold mb-2 text-accent-gold">Industry Focus</h3>
+                        <p class="text-gray-300">We specialize exclusively in architecture, engineering, and construction, speaking your language and understanding your clients.</p>
+                    </div>
+                    <div class="bg-gray-800 p-8 rounded-xl shadow-lg transform hover:scale-105 transition-transform duration-300 border-2 border-transparent hover:border-accent-gold">
+                        <h3 class="text-2xl font-semibold mb-2 text-accent-gold">Time-Saving</h3>
+                        <p class="text-gray-300">You focus on projects; we handle marketing, lead intake, and scheduling.</p>
+                    </div>
+                    <div class="bg-gray-800 p-8 rounded-xl shadow-lg transform hover:scale-105 transition-transform duration-300 border-2 border-transparent hover:border-accent-gold">
+                        <h3 class="text-2xl font-semibold mb-2 text-accent-gold">Filipino Innovation</h3>
+                        <p class="text-gray-300">Rooted in Likha, our solutions combine local creativity with professional precision.</p>
+                    </div>
+                    <div class="bg-gray-800 p-8 rounded-xl shadow-lg transform hover:scale-105 transition-transform duration-300 border-2 border-transparent hover:border-accent-gold">
+                        <h3 class="text-2xl font-semibold mb-2 text-accent-gold">Premium, Reliable Service</h3>
+                        <p class="text-gray-300">We provide consistent results, structured systems, and personal support.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+        <!-- How It Works Section -->
+        <section id="how-it-works" class="min-h-screen flex flex-col items-center justify-center py-20 bg-primary">
+            <div class="container mx-auto p-4 sm:p-6 lg:p-12 text-center w-full max-w-4xl px-4">
+                <h2 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-accent-gold mb-12">How Your DFY Lead System Works</h2>
+                <div class="flex flex-col md:flex-row justify-center items-stretch space-y-8 md:space-y-0 md:space-x-8">
+                    <!-- Step 1 -->
+                    <div class="flex-1 flex flex-col items-center text-center p-6 bg-gray-800 rounded-xl shadow-lg transform hover:scale-105 transition-all duration-300 border-2 border-transparent hover:border-accent-gold">
+                        <div class="bg-accent-gold text-primary font-bold w-12 h-12 flex items-center justify-center rounded-full text-2xl mb-4">1</div>
+                        <h3 class="text-xl font-semibold text-white mb-2">We Run Ads & Campaigns</h3>
+                        <p class="text-gray-300">Designed to reach your ideal clients.</p>
+                    </div>
+                    <!-- Step 2 -->
+                    <div class="flex-1 flex flex-col items-center text-center p-6 bg-gray-800 rounded-xl shadow-lg transform hover:scale-105 transition-all duration-300 border-2 border-transparent hover:border-accent-gold">
+                        <div class="bg-accent-gold text-primary font-bold w-12 h-12 flex items-center justify-center rounded-full text-2xl mb-4">2</div>
+                        <h3 class="text-xl font-semibold text-white mb-2">Custom Landing Page</h3>
+                        <p class="text-gray-300">Clients submit their information through a professional form.</p>
+                    </div>
+                    <!-- Step 3 -->
+                    <div class="flex-1 flex flex-col items-center text-center p-6 bg-gray-800 rounded-xl shadow-lg transform hover:scale-105 transition-all duration-300 border-2 border-transparent hover:border-accent-gold">
+                        <div class="bg-accent-gold text-primary font-bold w-12 h-12 flex items-center justify-center rounded-full text-2xl mb-4">3</div>
+                        <h3 class="text-xl font-semibold text-white mb-2">Lead Qualification Call</h3>
+                        <p class="text-gray-300">Our team screens leads based on your criteria.</p>
+                    </div>
+                    <!-- Step 4 -->
+                    <div class="flex-1 flex flex-col items-center text-center p-6 bg-gray-800 rounded-xl shadow-lg transform hover:scale-105 transition-all duration-300 border-2 border-transparent hover:border-accent-gold">
+                        <div class="bg-accent-gold text-primary font-bold w-12 h-12 flex items-center justify-center rounded-full text-2xl mb-4">4</div>
+                        <h3 class="text-xl font-semibold text-white mb-2">Schedule Consultation/Project Meeting</h3>
+                        <p class="text-gray-300">Qualified leads are booked directly with your team.</p>
+                    </div>
+                    <!-- Step 5 -->
+                    <div class="flex-1 flex flex-col items-center text-center p-6 bg-gray-800 rounded-xl shadow-lg transform hover:scale-105 transition-all duration-300">
+                        <div class="bg-accent-gold text-primary font-bold w-12 h-12 flex items-center justify-center rounded-full text-2xl mb-4">5</div>
+                        <h3 class="text-xl font-semibold text-white mb-2">You Close the Deal</h3>
+                        <p class="text-gray-300">Focus only on consultation and project execution.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+    <!-- Contact Section -->
+    <section id="contact" class="min-h-screen flex items-center justify-center py-20 bg-primary">
+        <div class="w-full max-w-2xl text-center">
+            <h2 class="text-4xl sm:text-5xl font-bold text-accent-gold mb-8">Ready to Build Your Growth System?</h2>
+            <p class="text-lg sm:text-xl leading-relaxed mb-8">
+                Partner with LikHaus Solutions and let us handle your lead generation and qualification. Focus on delivering exceptional projects while we ensure a consistent flow of ready-to-consult clients.
+            </p>
+            <a id="cta-link" href="https://calendly.com/likhaussolutions/consultation-call" class="inline-block px-8 py-3 rounded-lg text-lg font-semibold bg-accent-gold text-white hover:opacity-90 transition-opacity duration-300">
+                Book Your Consultation
+            </a>
+        </div>
+    </section>
+
+    </main>
+    
+    <!-- Footer -->
+    <footer class="text-center py-8 border-t border-gray-700 bg-primary">
+        <div class="container mx-auto px-4">
+            <!-- Social Media Icons -->
+            <div class="flex justify-center space-x-6 mb-4">
+                <a href="https://www.facebook.com/profile.php?id=61576235807582" aria-label="Facebook">
+                    <img src="https://cdn-icons-png.flaticon.com/128/2626/2626269.png" alt="Facebook icon" class="w-8 h-8 transition-transform duration-300 hover:scale-110" />
+                </a>
+                <a href="https://www.instagram.com/likhaussolutions/" aria-label="Instagram">
+                    <img src="https://cdn-icons-png.flaticon.com/128/4138/4138124.png" alt="Instagram icon" class="w-8 h-8 transition-transform duration-300 hover:scale-110" />
+                </a>
+                <a href="mailto:likhaussolutions@gmail.com" aria-label="Gmail">
+                    <img src="https://cdn-icons-png.flaticon.com/128/5968/5968534.png" alt="Gmail icon" class="w-8 h-8 transition-transform duration-300 hover:scale-110" />
+                </a>
+            </div>
+            <!-- Copyright and Tagline -->
+            <p class="text-sm text-gray-400 mb-2">© 2025 LikHaus Solutions. All rights reserved.</p>
+            <p class="text-sm font-semibold text-accent-gold italic">“Building systems. Creating success.”</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Toggle mobile menu
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
